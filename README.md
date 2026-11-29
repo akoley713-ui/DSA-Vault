@@ -152,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0024-swap-nodes-in-pairs](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0024-swap-nodes-in-pairs) |
 | [0050-powx-n](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0203-remove-linked-list-elements) |
+| [0206-reverse-linked-list](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0509-fibonacci-number) |
 | [3483-unique-3-digit-even-numbers](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Enumeration
@@ -295,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0141-linked-list-cycle) |
 | [0148-sort-list](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0148-sort-list) |
 | [0203-remove-linked-list-elements](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0203-remove-linked-list-elements) |
+| [0206-reverse-linked-list](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0328-odd-even-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0876-middle-of-the-linked-list) |
