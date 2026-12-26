@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0242-valid-anagram) |
 | [0443-string-compression](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0443-string-compression) |
+| [0649-dota2-senate](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0649-dota2-senate) |
 | [0796-rotate-string](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0796-rotate-string) |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/1957-delete-characters-to-make-fancy-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/3498-reverse-degree-of-a-string) |
@@ -263,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0011-container-with-most-water) |
+| [0649-dota2-senate](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0649-dota2-senate) |
 | [0881-boats-to-save-people](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0881-boats-to-save-people) |
 ## Timsort
 |  |
@@ -371,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0649-dota2-senate](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0649-dota2-senate) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/1823-find-the-winner-of-the-circular-game) |
