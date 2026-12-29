@@ -351,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0020-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0143-reorder-list](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0143-reorder-list) |
+| [0225-implement-stack-using-queues](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0225-implement-stack-using-queues) |
 | [0503-next-greater-element-ii](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0503-next-greater-element-ii) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/1944-number-of-visible-people-in-a-queue) |
@@ -373,8 +374,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0225-implement-stack-using-queues) |
 | [0649-dota2-senate](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0649-dota2-senate) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/1823-find-the-winner-of-the-circular-game) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/akoley713-ui/DSA-with-LeetCode/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
